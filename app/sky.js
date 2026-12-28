@@ -9,9 +9,9 @@ const smooth = (from, to, x) => {
 };
 // Sky at the top, middle and horizon, and the color of the nearest peaks.
 const light = [
-  ["#050a1c", "#0e2554", "#3a72b4", "#040819"],
-  ["#08205a", "#1d5dc0", "#8fcbf6", "#051233"],
-  ["#0f5bd6", "#49a5f8", "#d9f2ff", "#123c86"],
+  ["#13060a", "#421522", "#96344d", "#0d0408"],
+  ["#2a0b16", "#8b2943", "#f08ba0", "#18070c"],
+  ["#971832", "#e64560", "#ffe0e4", "#5a1425"],
 ].map((row) => row.map(hex));
 const rows = [
   [292, 150, 0.011, 3],
@@ -30,7 +30,7 @@ function puff(seed, flat) {
   canvas.height = 200;
   const c = canvas.getContext("2d");
   for (const [color, drop] of [
-    ["130,178,232", 14],
+    ["232,149,167", 14],
     ["255,255,255", 0],
   ])
     for (let i = 0; i < 64; i++) {

@@ -17,7 +17,7 @@ This is how Vinnu looks, reads and behaves, and why. Follow it for anything a pe
 
 Vinnu is for people who don’t want to learn another app. They say what they want, see it happen and stay in charge.
 
-The look comes from the name. Setup is a climb: it starts at night among dark peaks and ends above the clouds in daylight. After that Vinnu gets out of the way and becomes one small bar in the color of the night sky. The peaks stay as the shape of your voice while it listens.
+The look comes from the name. Setup is a climb: it starts at night among dark peaks and ends above the clouds in daylight. After that Vinnu gets out of the way and becomes one small translucent bar in deep burgundy. The peaks stay as the shape of your voice while it listens.
 
 ## Rules
 
@@ -62,7 +62,7 @@ Write as if you’re helping a friend who is good at their job and has no intere
 
 ### Color
 
-Vinnu’s own surfaces are always night blue with white text, in light mode and dark mode, so they’re easy to tell apart from the window underneath. The colors below are names in [tokens.json](design/tokens.json).
+Vinnu’s own surfaces use translucent burgundy with white text, in light mode and dark mode, so they’re easy to tell apart from the window underneath. Red marks the current selection and listening state. The colors below are names in [tokens.json](design/tokens.json).
 
 | Use | Token |
 | --- | --- |
@@ -77,9 +77,9 @@ Vinnu’s own surfaces are always night blue with white text, in light mode and 
 | It needs you | `warn` with a dash |
 | Recording or destroying | `stop`, always with words |
 
-`sky` and `indigo` belong to the logo, the microphone button and glows. Never put small words on `sky`.
+`sky` and `indigo` are the red brand colors for the microphone button and glows. Never put small words on `sky`.
 
-Red is rare on purpose. If something is merely off, it’s amber and there’s a way to turn it on.
+Warning amber remains reserved for a state that needs attention. Red stays in the brand and listening accents.
 
 ### Type
 
