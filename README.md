@@ -36,4 +36,4 @@ Add your own provider key in the app to use hosted AI features. The app does not
 
 ## License and attribution
 
-Vinnu is developed by **CHILUVERU VINAY KUMAR**. This repository adapts [OpenSky](https://github.com/saadkamal/opensky), originally created by Saad Kamal and OpenSky contributors. The MIT copyright notices for both projects are preserved in [LICENSE](LICENSE).
+Vinnu is developed by **CHILUVERU VINAY KUMAR**. 
