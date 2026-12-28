@@ -22,13 +22,13 @@
 
 ## Download e instalação
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Compilação a partir do código-fonte](#build-from-source)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Compilação a partir do código-fonte](#build-from-source)
 
 | Plataforma | Descarregar | Instalação |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | No Mac, arraste o Vinnu do DMG para **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | No Windows, execute `Setup.exe`. Para o ZIP portátil, extrair toda a pasta e iniciar `Vinnu.exe`. |
-| Linux · x64 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | **AppImage** — `chmod +x Vinnu-0.9.19-linux-x64.AppImage` → `./Vinnu-0.9.19-linux-x64.AppImage`. **tar.gz** — No Linux, instale as ferramentas, extraia o arquivo e execute `./vinnu`. [Guia de Linux](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | No Mac, arraste o Vinnu do DMG para **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | No Windows, execute `Setup.exe`. Para o ZIP portátil, extrair toda a pasta e iniciar `Vinnu.exe`. |
+| Linux · x64 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Vinnu-1.0.0-linux-x64.AppImage` → `./Vinnu-1.0.0-linux-x64.AppImage`. **tar.gz** — No Linux, instale as ferramentas, extraia o arquivo e execute `./vinnu`. [Guia de Linux](../linux.md) |
 
 Procure atualizações na bandeja ou em **Settings → More → Updates**. O Vinnu baixa novas versões do GitHub uma vez por dia e as instala quando você o fecha. O `tar.gz` você atualiza por conta própria.
 

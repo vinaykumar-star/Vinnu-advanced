@@ -22,13 +22,13 @@
 
 ## Letöltés és telepítés
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Fordítás forráskódból](#build-from-source)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Fordítás forráskódból](#build-from-source)
 
 | Platform | Letöltés | Beépítés |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | Macen húzd az Vinnut a DMG-fájlból az **Applications** mappába. |
-| Windows · x64 | [Setup.exe](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | Windowson futtasd a `Setup.exe` fájlt. A hordozható ZIP-re, húzza ki az egész mappát és indítsa `Vinnu.exe`. |
-| Linux · x64 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | **AppImage** — `chmod +x Vinnu-0.9.19-linux-x64.AppImage` → `./Vinnu-0.9.19-linux-x64.AppImage`. **tar.gz** — Linuxon telepítsd az eszközöket, majd kicsomagolás után futtasd a `./vinnu` parancsot. [Linux útmutató](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | Macen húzd az Vinnut a DMG-fájlból az **Applications** mappába. |
+| Windows · x64 | [Setup.exe](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | Windowson futtasd a `Setup.exe` fájlt. A hordozható ZIP-re, húzza ki az egész mappát és indítsa `Vinnu.exe`. |
+| Linux · x64 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Vinnu-1.0.0-linux-x64.AppImage` → `./Vinnu-1.0.0-linux-x64.AppImage`. **tar.gz** — Linuxon telepítsd az eszközöket, majd kicsomagolás után futtasd a `./vinnu` parancsot. [Linux útmutató](../linux.md) |
 
 Frissítést a tálcán vagy itt kereshet: **Settings → More → Updates**. Az Vinnu naponta egyszer letölti az új verziókat a GitHubról, és kilépéskor telepíti őket. A `tar.gz` archívumot kézzel kell frissíteni.
 

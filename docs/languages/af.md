@@ -22,13 +22,13 @@
 
 ## Aflaaie
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Bedryfstelsel | Aflaaie | Installasie |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.19 | [**DMG**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | Maak die DMG oop en sleep Vinnu na **Applications**. |
-| Windows · x64 · 0.9.19 | [**EXE**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | Voer `Setup.exe` uit. Pak die hele gids uit as jy die ZIP kies en open dan `Vinnu.exe`. |
-| Linux · x64 · 0.9.19 | [**AppImage**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [**tar.gz**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | Installeer die [lessenaargereedskap](../linux.md), pak die argief uit en voer `./vinnu` uit. Vir die AppImage (`chmod +x Vinnu-0.9.19-linux-x64.AppImage && ./Vinnu-0.9.19-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 1.0.0 | [**DMG**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | Maak die DMG oop en sleep Vinnu na **Applications**. |
+| Windows · x64 · 1.0.0 | [**EXE**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | Voer `Setup.exe` uit. Pak die hele gids uit as jy die ZIP kies en open dan `Vinnu.exe`. |
+| Linux · x64 · 1.0.0 | [**AppImage**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | Installeer die [lessenaargereedskap](../linux.md), pak die argief uit en voer `./vinnu` uit. Vir die AppImage (`chmod +x Vinnu-1.0.0-linux-x64.AppImage && ./Vinnu-1.0.0-linux-x64.AppImage`). |
 
 Die Mac- en Windows-aflaaie is onderteken. Apple het die Mac-app en die skyfbeeld genotariseer. Vir X11 is `xdotool` nodig. Volg die Hyprland-gids om die balk op Omarchy te laat sweef en kortpaaie te stel. Gebruik net een aktiewe skerm met Hyprland.
 

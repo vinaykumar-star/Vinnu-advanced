@@ -22,13 +22,13 @@
 
 ## Tsitsani pulogalamu
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | Makina | Tsitsani pulogalamu | Kuyika |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.19 | [**DMG**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | Tsegulani DMG ndi kukokera Vinnu ku **Applications**. |
-| Windows · x64 · 0.9.19 | [**EXE**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | Yambitsani `Setup.exe`. Pa ZIP, tulutsani chikwatu chonse ndi kutsegula `Vinnu.exe`. |
-| Linux · x64 · 0.9.19 | [**AppImage**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [**tar.gz**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | Ikani [zida za pa desiki](../linux.md), tulutsani mafayilo ndi kuyambitsa `./vinnu`. Kuti muyambitse AppImage (`chmod +x Vinnu-0.9.19-linux-x64.AppImage && ./Vinnu-0.9.19-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 1.0.0 | [**DMG**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | Tsegulani DMG ndi kukokera Vinnu ku **Applications**. |
+| Windows · x64 · 1.0.0 | [**EXE**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | Yambitsani `Setup.exe`. Pa ZIP, tulutsani chikwatu chonse ndi kutsegula `Vinnu.exe`. |
+| Linux · x64 · 1.0.0 | [**AppImage**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | Ikani [zida za pa desiki](../linux.md), tulutsani mafayilo ndi kuyambitsa `./vinnu`. Kuti muyambitse AppImage (`chmod +x Vinnu-1.0.0-linux-x64.AppImage && ./Vinnu-1.0.0-linux-x64.AppImage`). |
 
 Mapaketi a Mac ndi Windows asainidwa. Apple yatsimikizira pulogalamu ya Mac ndi chithunzi cha disiki. X11 imagwiritsa ntchito `xdotool`. Pa Omarchy tsatirani kalozera wa Hyprland kuti bala iyandame ndi kukhazikitsa njira zachidule. Hyprland imafuna chophimba chimodzi chogwira ntchito.
 

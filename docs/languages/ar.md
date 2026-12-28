@@ -22,13 +22,13 @@
 
 ## التنزيل
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
 | النظام | التنزيل | التثبيت |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.19 | [**DMG**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | افتح ملف DMG واسحب Vinnu إلى **Applications**. |
-| Windows · x64 · 0.9.19 | [**EXE**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | شغّل `Setup.exe`. لاستخدام ZIP، استخرج المجلد كله وافتح `Vinnu.exe`. |
-| Linux · x64 · 0.9.19 | [**AppImage**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [**tar.gz**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | ثبّت [أدوات سطح المكتب](../linux.md) وفكّ ضغط الأرشيف، ثم شغّل `./vinnu`. لتشغيل AppImage (`chmod +x Vinnu-0.9.19-linux-x64.AppImage && ./Vinnu-0.9.19-linux-x64.AppImage`). |
+| macOS · Apple Silicon · 1.0.0 | [**DMG**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | افتح ملف DMG واسحب Vinnu إلى **Applications**. |
+| Windows · x64 · 1.0.0 | [**EXE**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | شغّل `Setup.exe`. لاستخدام ZIP، استخرج المجلد كله وافتح `Vinnu.exe`. |
+| Linux · x64 · 1.0.0 | [**AppImage**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [**tar.gz**](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | ثبّت [أدوات سطح المكتب](../linux.md) وفكّ ضغط الأرشيف، ثم شغّل `./vinnu`. لتشغيل AppImage (`chmod +x Vinnu-1.0.0-linux-x64.AppImage && ./Vinnu-1.0.0-linux-x64.AppImage`). |
 
 ملفات Mac وWindows موقّعة. وثّقت Apple تطبيق Mac وصورة القرص. يتطلّب X11 أداة `xdotool`. على Omarchy اتّبع دليل Hyprland لضبط الشريط العائم والاختصارات. استخدم شاشة نشطة واحدة فقط مع Hyprland.
 

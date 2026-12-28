@@ -22,17 +22,17 @@
 
 ## 下載
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Linux / Omarchy](../linux.md)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Linux / Omarchy](../linux.md)
 
-0.9.19 安裝版支援繁體中文、簡體中文、英文和韓文介面。Vinnu 會依照系統的語言偏好設定顯示介面。
+1.0.0 安裝版支援繁體中文、簡體中文、英文和韓文介面。Vinnu 會依照系統的語言偏好設定顯示介面。
 
 在系統匣或 **設定 → 更多 → 更新**（Settings → More → Updates）檢查更新。首次檢查前，Vinnu 會提示你可以關閉自動更新。支援自動更新的版本預設每天檢查一次 GitHub，發現新版本後會在背景下載，結束程式時安裝。`tar.gz` 版請自行更新。
 
 | OS | 下載 | 安裝 |
 | --- | --- | --- |
-| macOS · Apple Silicon · 0.9.19 | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | 開啟 DMG，將 Vinnu 拖曳至「應用程式」（**Applications**）。 |
-| Windows · x64 · 0.9.19 | [Setup EXE](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | 執行安裝程式。使用 ZIP 時，先解壓縮整個資料夾，再開啟 `Vinnu.exe`。 |
-| Linux · x64 · 0.9.19 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | 使用 AppImage 時請執行 `chmod +x Vinnu-0.9.19-linux-x64.AppImage && ./Vinnu-0.9.19-linux-x64.AppImage`. **tar.gz** · 安裝[桌面工具](../linux.md)，解壓縮後在資料夾內執行 `./vinnu`。 |
+| macOS · Apple Silicon · 1.0.0 | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | 開啟 DMG，將 Vinnu 拖曳至「應用程式」（**Applications**）。 |
+| Windows · x64 · 1.0.0 | [Setup EXE](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | 執行安裝程式。使用 ZIP 時，先解壓縮整個資料夾，再開啟 `Vinnu.exe`。 |
+| Linux · x64 · 1.0.0 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | 使用 AppImage 時請執行 `chmod +x Vinnu-1.0.0-linux-x64.AppImage && ./Vinnu-1.0.0-linux-x64.AppImage`. **tar.gz** · 安裝[桌面工具](../linux.md)，解壓縮後在資料夾內執行 `./vinnu`。 |
 
 Mac 與 Windows 下載檔均已簽署，Apple 也已對 Mac 應用程式及磁碟映像檔完成公證。X11 使用 `xdotool`。使用 Omarchy / Hyprland 時，請只啟用一台顯示器。
 

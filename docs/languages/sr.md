@@ -22,13 +22,13 @@
 
 ## Преузимање и инсталација
 
-[Vinnu 0.9.19](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v0.9.19) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/SHA256SUMS) · [Компајлирање из изворног кода](#build-from-source)
+[Vinnu 1.0.0](https://github.com/vinaykumar-star/Vinnu-advanced/releases/tag/v1.0.0) · [SHA-256](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/SHA256SUMS) · [Компајлирање из изворног кода](#build-from-source)
 
 | Платформа | Преузмите | Инсталација |
 | --- | --- | --- |
-| macOS · Apple Silicon | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-mac-arm64.zip) | На Mac рачунару превуци Vinnu из DMG датотеке у фасциклу **Applications**. |
-| Windows · x64 | [Setup.exe](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-win-x64.zip) | На Windows-у покрени `Setup.exe`. За преносиви ZIP, извадите целу фасцину и покренуте `Vinnu.exe`. |
-| Linux · x64 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v0.9.19/Vinnu-0.9.19-linux-x64.tar.gz) | **AppImage** — `chmod +x Vinnu-0.9.19-linux-x64.AppImage` → `./Vinnu-0.9.19-linux-x64.AppImage`. **tar.gz** — На Linux-у инсталирај потребне алате, распакуј архиву и покрени `./vinnu`. [Линукс водич](../linux.md) |
+| macOS · Apple Silicon | [DMG](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.dmg) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-mac-arm64.zip) | На Mac рачунару превуци Vinnu из DMG датотеке у фасциклу **Applications**. |
+| Windows · x64 | [Setup.exe](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64-Setup.exe) · [ZIP](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-win-x64.zip) | На Windows-у покрени `Setup.exe`. За преносиви ZIP, извадите целу фасцину и покренуте `Vinnu.exe`. |
+| Linux · x64 | [AppImage](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.AppImage) · [tar.gz](https://github.com/vinaykumar-star/Vinnu-advanced/releases/download/v1.0.0/Vinnu-1.0.0-linux-x64.tar.gz) | **AppImage** — `chmod +x Vinnu-1.0.0-linux-x64.AppImage` → `./Vinnu-1.0.0-linux-x64.AppImage`. **tar.gz** — На Linux-у инсталирај потребне алате, распакуј архиву и покрени `./vinnu`. [Линукс водич](../linux.md) |
 
 Ажурирања потражите у системској палети или у **Settings → More → Updates**. Vinnu једном дневно преузима нове верзије са GitHub-а и инсталира их кад га затворите. Архиву `tar.gz` ажурирате сами.
 
